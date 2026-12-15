@@ -52,6 +52,11 @@ The second command removes leftover configuration files.
 
 ## Release Notes
 
+### Version 2.6.1
+- Search and import GEO studies from NCBI (GEOdb)
+- Session persistence: the app keeps your session when your computer sleeps
+- Bug fixes: DEG scatter plot, KEGG pathways, and Mac heatmap/SVG downloads
+
 ### Version 2.5.0
 - Match Web iDEP Version to Avoid Confusion
 - Ship pandoc in app to support rmarkdown generation
