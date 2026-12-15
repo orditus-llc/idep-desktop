@@ -37,6 +37,7 @@ Download the file for your platform from the latest [release](https://github.com
    **Upgrading from an older version:** you must use the terminal. Ubuntu's App Center can't upgrade a downloaded `.deb` and will show "Installed" greyed out.
    ```console
    cd ~/Downloads
+   sudo apt update
    sudo apt install ./idep-x.y.z-linux-amd64.deb
    ```
    The `cd ~/Downloads` line assumes the file is in your Downloads folder.
